@@ -71,8 +71,4 @@
 # 
 <br>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=praxezz&hide_title=true&bg_color=000000&color=FFFFFF&line=27c93f&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=false"/>
-</div>
 
